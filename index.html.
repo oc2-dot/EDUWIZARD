@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDUWIZARD - Tech & Homework Help</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f7f7f7; margin: 0; padding: 0; }
+    header { background-color: #4CAF50; color: white; text-align: center; padding: 30px; }
+    header h1 { margin: 0; font-size: 2em; }
+    header p { margin-top: 10px; font-size: 1.2em; }
+    main { max-width: 700px; margin: auto; padding: 20px; }
+    h2 { color: #333; margin-top: 30px; }
+    .services { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+    .service-btn { background-color: #4CAF50; color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer; flex:1; min-width: 150px; text-align: center; font-weight: bold; }
+    .service-btn:hover { background-color: #45a049; }
+    .contact { margin-top: 30px; padding: 15px; background-color: #4CAF50; color: white; text-align: center; border-radius: 5px; }
+    .contact a { color: white; text-decoration: none; font-weight: bold; }
+    p.note { margin-top: 10px; font-style: italic; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EDUWIZARD</h1>
+    <p>Tech & Homework Help</p>
+  </header>
+  <main>
+    <h2>Need help with school or technology?</h2>
+
+    <div class="services">
+      <button class="service-btn" onclick="document.getElementById('contact').scrollIntoView()">Homework understanding</button>
+      <button class="service-btn" onclick="document.getElementById('contact').scrollIntoView()">Computer basics</button>
+      <button class="service-btn" onclick="document.getElementById('contact').scrollIntoView()">Phone setup</button>
+      <button class="service-btn" onclick="document.getElementById('contact').scrollIntoView()">Organizing files & apps</button>
+      <button class="service-btn" onclick="document.getElementById('contact').scrollIntoView()">Basic troubleshooting</button>
+    </div>
+
+    <p class="note">I’m friendly, patient, and I can do it <strong>for ships</strong>! 😄</p>
+
+    <div class="contact" id="contact">
+      <p>Contact me:</p>
+      <p>Message me directly or email me at <a href="mailto:akazamuke@gmail.com">akazamuke@gmail.com</a></p>
+    </div>
+
+    <p class="note">Perfect for students who want clear explanations and extra support outside class.</p>
+  </main>
+</body>
+</html>
